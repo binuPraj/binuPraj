@@ -3,9 +3,9 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Binu</h1>
-<h3 align="center">A passionate backend developer from Nepal</h3>
+<h3 align="center">A passionate AI\ML and Backend developer</h3>
 
-- 🌱 I’m currently intterested in **AI and ML**
+- 🌱 I’m currently interested in **AI\ML**
 - 📫 How to reach me: **unxaun@gmail.com**  
 - Connect with me on Instagram — I'm more active there  
 
